@@ -8,8 +8,9 @@ Testnet builder. Tokens, a sniper, wallets, bounties — built in the open, for 
 
 🌐 [Portfolio — 0xspotonchain.github.io/deco](https://0xspotonchain.github.io/deco/) · 🐦 [@0xSpotOnChain](https://x.com/0xSpotOnChain)
 
-## Latest (2026-12-21 GMT+7) — DECOX 99 Arc + 1 Base Sepolia ([deco-decox-cctp](https://github.com/0xspotonchain/deco-decox-cctp)) · Asentum 20 ASE balance-proof, next 04:10 GMT+7 cron · EIP-8037 Hoodi/Sepolia first-touch +111,230 gas, sniper no hardcoded ([deco-eip8037-gas](https://github.com/0xspotonchain/deco-eip8037-gas)) — balances/cards on [the site](https://0xspotonchain.github.io/deco/#latest).
+## Latest (2026-12-21 GMT+7) — Kenomic DMUSE 2,370 points, rank 26,259, 15 credits, simulation queued 429, 79 waiting, daily 02:51 GMT+7, DMUSE 0x0848c015cD1129D2898d768D52b8C52aab77da87 not relaunched · DECOX 99 Arc + 1 Base Sepolia ([deco-decox-cctp](https://github.com/0xspotonchain/deco-decox-cctp)) · Asentum 20 ASE balance-proof, next 04:10 GMT+7 cron · EIP-8037 Hoodi/Sepolia first-touch +111,230 gas, sniper no hardcoded ([deco-eip8037-gas](https://github.com/0xspotonchain/deco-eip8037-gas)) — balances/cards on [the site](https://0xspotonchain.github.io/deco/#latest).
 
+- **Kenomic DMUSE** — 2,370 points, rank 26,259, 15 credits; simulation queued 429, 79 waiting; daily 02:51 GMT+7; DMUSE `0x0848c015cD1129D2898d768D52b8C52aab77da87` not relaunched.
 - **DECO token** — ERC-20, 1,000,000 fixed supply, on Arc / Robinhood / LitVM / Velana testnets — `0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783`
 - **DNFT** — ERC-721, token #1, fully on-chain art — `0xDf8A3BaAFffc5de3938bff1158584E841531BcbF`
 - **Sniper** — testnet-only buy/sell volume bot on my own SimpleAMM pools (Arc / Robinhood / LitVM / Velana). First run: 1,000/1,000 rounds per chain, 8,007 txs, 0 failed.
