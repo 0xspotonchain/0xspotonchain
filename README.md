@@ -8,7 +8,7 @@ Testnet builder. Tokens, a sniper, wallets, bounties — built in the open, for 
 
 🌐 [Portfolio — 0xspotonchain.github.io/deco](https://0xspotonchain.github.io/deco/) · 🐦 [@0xSpotOnChain](https://x.com/0xSpotOnChain)
 
-## What I'm building
+## Latest (2026-12-21 GMT+7) — DECOX 99 Arc + 1 Base Sepolia ([deco-decox-cctp](https://github.com/0xspotonchain/deco-decox-cctp)) · Asentum 20 ASE balance-proof, next 04:10 GMT+7 cron · EIP-8037 Hoodi/Sepolia first-touch +111,230 gas, sniper no hardcoded ([deco-eip8037-gas](https://github.com/0xspotonchain/deco-eip8037-gas)) — balances/cards on [the site](https://0xspotonchain.github.io/deco/#latest).
 
 - **DECO token** — ERC-20, 1,000,000 fixed supply, on Arc / Robinhood / LitVM / Velana testnets — `0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783`
 - **DNFT** — ERC-721, token #1, fully on-chain art — `0xDf8A3BaAFffc5de3938bff1158584E841531BcbF`
@@ -19,7 +19,7 @@ Testnet builder. Tokens, a sniper, wallets, bounties — built in the open, for 
 
 ## Repos
 
-- [deco](https://github.com/0xspotonchain/deco) — portfolio site
+- [deco](https://github.com/0xspotonchain/deco) — portfolio site · [deco-decox-cctp](https://github.com/0xspotonchain/deco-decox-cctp) — DECOX CCTP proof (99 Arc / 1 Base) · [deco-eip8037-gas](https://github.com/0xspotonchain/deco-eip8037-gas) — EIP-8037 first-touch +111,230 report
 - [deco-tokens](https://github.com/0xspotonchain/deco-tokens) — DECO + DNFT contracts, logo, token list
 - [deco-sniper](https://github.com/0xspotonchain/deco-sniper) — the sniper
 - [deco-wallet](https://github.com/0xspotonchain/deco-wallet) — multichain burner wallet tools (MIT, fork it)
